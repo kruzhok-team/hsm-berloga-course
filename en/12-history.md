@@ -20,7 +20,7 @@ new knowledge created engineering devices that later went into mass use. For exa
 Christiaan Huygens not only studied optics but also invented the pendulum clock, which
 went into serial production.
 
-In the 19th century the inventor came to the fore—this type of engineer embodied new
+In the 19th century the inventor came to the fore — this type of engineer embodied new
 capabilities and a new social function in the device he created. The most striking example
 of this era is Thomas Edison, who patented a huge number of inventions.
 
@@ -29,13 +29,13 @@ to the fore: they were able to assemble huge systems of thousands of people and 
 enterprises. This is how the space and nuclear projects came about, and the symbol of this
 era is rightly Sergei Korolev, the chief designer of the Soviet space program.
 
-At the end of the 20th century, together with the digital revolution, we saw the era of
-*start-up founders*—inventors of a new wave who created virtual universes and changed the
-way people live by relying on new digital technologies.
+At the end of the 20th century, together with the digital revolution, the era of start-up founders began — 
+inventors of a new wave who created virtual universes and changed the way people live by 
+relying on new digital technologies.
 
 And who now, in the first half of the 21st century, embodies the engineer best suited to
 the times? Who can change the world in the new conditions by relying on new technologies?
-We believe that it is the *cyber-physicist*—the one who applies modern digital
+We believe that it is the *cyber-physicist* — the one who applies modern digital
 technologies and artificial intelligence to improve the physical world. The subject of a
 cyber-physicist's work is creating complex systems with autonomous control. Behind this
 lies a long history and culture of autonomous control.
@@ -73,8 +73,8 @@ For the first time, the question of programmable mechanical calculating machines
 
 ![Telegraph key](images/telegraph-key.png)
 
-But steampunk—the world of steam-powered computers that science fiction writers dreamed
-of—never happened. This was because electricity came to the fore, and with it the
+But steampunk — the world of steam-powered computers that science fiction writers dreamed
+of — never happened. This was because electricity came to the fore, and with it the
 telegraph, which turned the whole world upside down by letting people contact each other
 and pass on information quickly.
 
@@ -89,11 +89,11 @@ orders. The world of the 21st-century consumer economy has its roots in this inn
 
 ![Relay](images/relay.png)
 
-The main element of the telegraph and of telephone exchanges—the relay, which can switch
-states under the action of an electromagnetic field—became the unit of the new digital
+The main element of the telegraph and of telephone exchanges — the relay, which can switch
+states under the action of an electromagnetic field — became the unit of the new digital
 civilization, its basic logic element. Relays and the systems built on them became
 full-fledged autonomous operators: they gradually replaced switchboard operators and then
-became the basis of complex control systems—from industrial automation to the first
+became the basis of complex control systems, from industrial automation to the first
 computers of World War II.
 
 ![Vacuum tubes](images/vacuum-tubes.jpg)
@@ -107,7 +107,7 @@ technology.
 
 ![Transistors](images/transistors.png)
 
-Quite soon the vacuum tube was replaced by the silicon transistor—a "digital relay", the
+Quite soon the vacuum tube was replaced by the silicon transistor — a "digital relay", the
 basic building block of modern digital control systems. Silicon Valley and the huge number
 of technology companies we know today became possible precisely thanks to this
 technology.
@@ -124,7 +124,7 @@ us today.
 ![Stafford Beer (1926–2002)](images/stafford-beer.png)
 
 The mass spread of digital control gave rise to a new approach to working with knowledge.
-*Cybernetics* emerged as the science of control, of creating and modeling complex systems.
+*Cybernetics* emerged as the science of control — of creating and modeling complex systems.
 Stafford Beer, one of the classics of British cybernetics, known for Cybersyn, a unique
 project of cybernetic government management, and for a number of books on the cybernetic
 management of enterprises, believed that the most important thing in autonomous control is
@@ -147,7 +147,7 @@ The next big milestone in the development of autonomous control was the global
 connectivity of the world. Thanks to worldwide telephone networks and then to the
 fast-growing internet, within just a few decades the whole inhabited part of the planet
 became part of a common information network. Humanity found itself in a completely
-different world—a world in which people constantly exchange information, and this
+different world — a world in which people constantly exchange information, and this
 information is very hard to hide or restrict.
 
 In the age of ubiquitous connectivity, an engineer has to work with enormous amounts of
@@ -173,29 +173,29 @@ with and build into their activities.
 
 To sum up this historical journey, let us look at the tasks and problems that a modern
 engineer solves. This is no longer just the automation of a single physical process but
-so-called *wicked problems*—problems that are hard even to formulate.
+so-called *wicked problems* — problems that are hard even to formulate.
 
-Let us outline the main features of wicked problems, the situations engineers have to face:
+Let us outline the main features of wicked problems, the situations engineers have to face.
 
-- *Consensus on the solution is hard to reach*—we live in a world with many different
+- *Consensus on the solution is hard to reach*. We live in a world with many different
   positions (professional, political, and others), between which it is hard to reach a
   consensus. For example, food delivery makes life better for some people but is ruinous
   for traditional retail.
 
-- *Involves value conflicts between the participants*—people in the world have different
+- *Involves value conflicts between the participants*. People in the world have different
   values connected with religion, family, way of life, and vision of the future. When
   creating a new solution, it is important to understand that it may lead to a conflict of
   values. Thus, the values of the consumer society embodied in many modern services and
   technologies conflict with religious values.
 
-- *A high level of uncertainty and ambiguity*—the growth of the population and of
+- *A high level of uncertainty and ambiguity*. The growth of the population and of
   connectivity and the increasing complexity of technical systems make the world ever more
   complex and unpredictable. An engineer cannot be sure that all the operating conditions
   of a system will stay the same in the future, which means a high level of uncertainty in
   the system's work. For example, the COVID-19 pandemic, whose effect no one could have
   foreseen, disrupted all the usual social processes.
 
-- *Includes many dependent and independent parameters*—developing systems requires
+- *Includes many dependent and independent parameters*. Developing systems requires
   combining parameters from many areas: economics, ecology, usability, technological
   feasibility, and so on. Some of these parameters are linked in complex ways, and some are
   independent of each other. It becomes important for the engineer to find the right
@@ -204,14 +204,14 @@ Let us outline the main features of wicked problems, the situations engineers ha
   environment cleaner, but they cannot solve the general problem of city road networks
   overloaded with private cars.
 
-- *Has no quick and universal solution*—the days are gone when science and engineering
-  gave unconditionally effective answers to the questions asked. Today more and more
+- *Has no quick and universal solution*. The days when science and engineering
+  gave unconditionally effective answers to the questions asked are gone. Today more and more
   technical solutions draw well-deserved criticism from society. From the technical point
-  of view, too, it is impossible to work out common standards for all use cases. Instead
+  of view, it is impossible to work out common standards for all use cases. Instead
   of universal solutions, modern engineers lean towards construction kits and customizable
   solutions that can be modified when the task changes.
 
-- *May last for a long time, change while it is being solved, and reappear*—the time it
+- *May last for a long time, change while it is being solved, and reappear*. The time it
   takes to develop and introduce a system can be comparable to the pace of the changes
   around it, so the developer can no longer rely on a stable picture of the surrounding
   world during design. This is most visible in agriculture, which also became a field of
@@ -220,8 +220,8 @@ Let us outline the main features of wicked problems, the situations engineers ha
   turn leads to new problems (for example, diseases of monocultures or soil depletion)
   that require modifying the existing solutions or creating new ones.
 
-- *Requires the system to keep learning and adapting while it works*—not only the users
-  of systems but also the intelligent systems themselves must keep learning as they work
+- *Requires the system to keep learning and adapting while it works*. Not only the users
+  of systems but also the intelligent systems themselves have to keep learning as they work
   and adapt to the changing world in which they are to work for a long time. In the near
   future, the number of spacecraft and the amount of space debris in Earth orbit will
   reach such a level that spacecraft will have to learn to choose their routes and orbits

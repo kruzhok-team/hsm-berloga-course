@@ -18,7 +18,7 @@ The course consists of 13 modules:
 * [Module 4. States](04-states.md)
 * [Module 5. Events](05-events.md)
 * [Module 6. Object-oriented programming](06-oop.md)
-* [Module 7. HSM outside "Apiary Defence"](07-hsm-outside-game.md)
+* [Module 7. HSM outside of "Apiary Defence"](07-hsm-outside-game.md)
 * [Module 8. Complex tasks](08-complex-tasks.md)
 * [Module 9. Programming tournament](09-tournament.md)
 * [Module 10. Final assessment](10-final-assessment.md)

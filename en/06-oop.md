@@ -7,19 +7,19 @@
 This module is devoted to *object-oriented programming*: we will see that controlling the
 actions of the drones in the game "Apiary Defence" relies on exactly this approach to
 modeling and programming. Before we move on to the objects in a program, let's look at the
-third key element of state machines—*actions*.
+third key element of state machines — *actions*.
 
 ## What is an action?
 
-Let's look at the *actions* of the drones in the game that are given in a state machine
-diagram. The actions of a drone result from executing the *commands* of the drone's
+Let's look at the *actions* of drones in the game that are given in a state machine
+diagram. The actions of a drone result from executing the *commands* of a drone's
 subsystems. Commands are called on entry to or exit from states or when events occur. The
 programmer who creates a state machine diagram can choose the way of describing the
 actions in the program that is convenient, concise, and best suited to the problem at hand.
 
 ![The default "Stapler" program](images/stepler-program-default.png)
 
-In state machine diagrams, we most often meet actions *on entry* to and *on exit* from a
+In state machine diagrams, we most often encounter actions *on entry* to and *on exit* from a
 state (in the HSM standard, *entry behavior* and *exit behavior*). Entry actions run when
 the state machine enters the state. For example, in the default program of "Apiary
 Defence", entering the `Scan` state calls the command with an argument
@@ -27,8 +27,8 @@ Defence", entering the `Scan` state calls the command with an argument
 run when the current state is replaced by another one because an event has occurred. An
 entry or exit action can consist of several commands executed one after another. Note that
 in state machine diagrams, entry ![entry](images/icon-entry.png) and exit
-![exit](images/icon-exit.png)—in the game, `General.Entry` (*Общие.Вход*) and
-`General.Exit` (*Общие.Выход*)—are not events but special technical notations that let you
+![exit](images/icon-exit.png) — in the game, `General.Entry` (*Общие.Вход*) and
+`General.Exit` (*Общие.Выход*) — are not events but special technical notations that let you
 perform actions when states change.
 
 ![State machine diagram of the microwave with a grill](diagrams/6/microwave.svg)
@@ -49,7 +49,7 @@ the `Door open` state, the lamp is turned on and off.
 
 ![The program that drives the drone as far as it can go](images/drive-forward-program.png)
 
-A state machine diagram also lets you describe actions performed when events occur.
+A state machine diagram also lets you describe actions that run when events occur.
 Actions can be performed on internal transitions, which are described inside states, for
 example, on the `Navigation.MoveCompleted` event (*Навигация.ДвижениеЗавершено*)
 ![Navigation.MoveCompleted](images/icon-movement-done.png). The actions on an event can
@@ -96,13 +96,13 @@ module: `Navigation.SetCoordinate…` (*Навигация.ЗадатьКоор�
 movement is over, and so that the state must change, is the `Navigation.MoveCompleted`
 event.
 
-Now let's get back to describing the objects in the game "Apiary Defence". The game
-recreates a virtual environment in which *objects* act: autonomous systems, or drones. You
-can think of a drone as a complex engineering device made up of subsystems, for example, a
-weapon control subsystem or a navigation subsystem.
+Now let's return to the objects in "Apiary Defence". The game recreates a virtual environment 
+populated by objects — autonomous systems, or drones. A drone can be thought of 
+as a complex engineering device composed of subsystems, such as a weapon control subsystem 
+or a navigation subsystem.
 
 This decomposition can go further, because the subsystems themselves can also consist of
-objects—instruments. For example, the subsystem responsible for the drone's orientation in
+objects — instruments. For example, the subsystem responsible for the drone's orientation in
 space and its movement can be arranged as in the figure:
 
 ![The drone's devices for orientation and movement](images/drone-devices.png)
@@ -126,14 +126,13 @@ Let's look at the `Navigation` module of the drones in "Apiary Defence". This mo
 raise events, for example, when the drone's movement is completed or when the drone collides
 with an obstacle. The module also contains commands for resetting or setting coordinates,
 for starting a movement towards a particular goal, or for stopping it. Besides, the
-`Navigation` module can be described by a set of parameters. Some of them are available in
-the program (for example, the last distance traveled, `LastMoveDistance`
-(*ПоследняяДистанция*), or the speed of the drone, `Speed` (*Скорость*)), while others are
-not directly available to the programmer but are internal parameters or constants of the
-drone (for example, its dimensions, which have to be taken into account when you create
-movement programs).
+`Navigation` module can be described by a set of parameters. Some of them can be used directly 
+in the program (for example, the last distance traveled, `LastMoveDistance`
+(*ПоследняяДистанция*), or the speed of the drone, `Speed` (*Скорость*)), while others are 
+internal parameters or constants of the drone (for example, its dimensions, which 
+have to be taken into account when you create movement programs).
 
-Examples of using the `Navigation` module are a program in which the "Autoborder" drives
+An example of using the `Navigation` module is a program in which the "Autoborder" drives
 forward a given number of cells, for example, at the very beginning of a wave, or more
 complex tactical programs in which the "Autoborder" has to move along a special path to
 attract the attention of the enemy drones.
@@ -146,13 +145,12 @@ virtual world of the game and controlling the system of drones.
 ## A problem to solve on your own
 
 ### Problem
-> Modify the program so that, if the drone's integrity is below 50 %, it returns to the
-> base, repairs itself, and then goes back into combat.
+> Modify the program so that, if the drone's integrity is below 50 %, it returns to the base, repairs itself, and then goes back into combat.
 
 ## Notes for the teacher
 
-This module is one of the most difficult in the course, because it involves working with
-modeling. In Module 4, we already looked at the simplest way of modeling in programming:
+This module is one of the most difficult in the course, because it involves modeling.
+In Module 4, we already looked at the simplest way of modeling in programming:
 naming variables, and in our case, naming the states in a state machine diagram. Behind the
 name of a state lies the programmer's *idea* of what the drone should do while it is in this
 state. The change of states in a state machine is the *control model* of the system: how the
@@ -160,20 +158,20 @@ programmer imagines the operation of the system changing over time.
 
 ![The state machine diagram and the object model of the drone](images/hsm-and-object-model.png)
 
-However, a state machine diagram alone is not enough. The programmer must have an idea of
+However, a state machine diagram alone is not enough. The programmer must have an understanding of
 the controlled system, in our case, of the system of drones and the virtual world they act
 in. This requires another model: a model of how the world the programmer works with is
 arranged, or, as it is also called, the programmer's *ontological ideas*.
 
 The game "Apiary Defence" shows the *object-oriented approach* to modeling and programming
 the game world. The object-oriented model of the world is given to the player ready-made: it
-is a hierarchy of objects and their relations. Objects have properties and interact with
+is a hierarchy of objects and their relations. Objects have properties and interactions with
 each other. In this approach, the game world consists both of separate interacting drone
 objects and of their subsystem objects, called modules. A drone object is controlled by
 executing commands in its child module objects, by reacting to the events of the module
 objects, and by changing the variables of the module objects.
 
-An important part of object-oriented programming is the hierarchy, which makes it possible
+An important part of object-oriented programming is a hierarchy, which makes it possible
 to single out general categories and to group similar types of objects. If you look closely
 at the set of available commands and events of the drone modules, you can see how similar
 the weapon modules (`Weapon` (*Оружие*) and `MassWeapon` (*ОружиеМассовое*)) or the modules
@@ -181,10 +179,10 @@ of the drones' special abilities (`Repair` (*Починка*) and `Overdrive` (*
 these groups of modules could be combined into more general categories. In object-oriented
 programming, this is called *inheritance*.
 
-To reveal the *method* of modeling being used, the schemes that students draw on their own
-are very important. We recommend not using the ready-made schemes we have looked at above,
-but giving the students a task: to draw how a drone is built, to mark the modules used in
+Student-drawn schemes are very important for revealing the *method* of modeling being used.
+We recommend not using the ready-made schemes we have looked at above,
+but giving the students a task: to draw a diagram of a drone’s structure, to mark the modules used in
 the programs (not only `Navigation`, but others too), and so on. This makes it possible to
-see and discuss object-oriented programming as a method, as one of the approaches to
-representing reality in a program, to discuss where this method can be applied, and to see
+understand and discuss object-oriented programming as a method, as one of the approaches to
+representing reality in a program, to discuss where this method can be applied, and to discover
 its limitations.

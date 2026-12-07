@@ -62,7 +62,7 @@ and ПНСТ 983-2024 (the index of English equivalents), as in the English vers
 - **Names.** The states, events and actions have the English names of `diagrams/*.graphml`
   and of the relabelled figures; the microwave and the smart greenhouse use the same names
   as the English `hsm-arduino-course`.
-- **Links.** Russian-language pages and videos are marked "(in Russian)".
+- **Links.** Russian-language pages, videos and other external resources are marked with the italicized note *(content in Russian)* immediately after the link (or after the link text). Use Markdown italics: `*(content in Russian)*`.
 - **Spelling.** US English (except the proper name "Apiary Defence"); decimal point; SI units
   with a space.
 
@@ -74,8 +74,9 @@ and ПНСТ 983-2024 (the index of English equivalents), as in the English vers
 | drawings, schemes, charts and HSM figures with typed text | the labels relabelled |
 | annotated game screenshots (`apiary-game-window.jpg`, `apiary-program-editor.png`, `drone-devices.png`) | the callouts relabelled, the game interface stays Russian |
 | game editor screenshots | the program titles and state names relabelled; the interface (`ВХОД`, buttons, icons) stays Russian |
-| game screenshots and interface (`apiary-ant.jpg`, `apiary-led-debugging.jpg`, `apiary-polygon.jpg`, `apiary-stepler-card.jpg`, `apiary-wave-honey.png`, `apiary-start-menu.jpg`, `stepler-info-panel.jpg`, `stepler-on-field.jpg`), the comics (`apiary-comics-*.jpg`) and the posters (`*-infographic.png`) | kept Russian, the text gives the labels |
-| the handwritten sketch `ant-handmade-diagram.jpg` | kept Russian, a *Labels:* line under it translates it |
+| game screenshots and interface (`apiary-ant.jpg`, `apiary-led-debugging.jpg`, `apiary-polygon.jpg`, `apiary-stepler-card.jpg`, `apiary-wave-honey.png`, `stepler-info-panel.jpg`, `stepler-on-field.jpg`), the comics (`apiary-comics-*.jpg`) and the posters (`*-infographic.png`) | kept Russian, the text gives the labels |
+| game start menu (`apiary-start-menu.jpg`) | English UI screenshot |
+| handwritten sketch `ant-handmade-diagram.jpg` | redrawn with English labels in a handwritten blue-ink style |
 | photos and figures without Russian text | copied |
 | `intro-workshop/slides/workshop-slides.pptx` | the slide texts translated; the pictures of slides 3, 4, 10–13 replaced by the English figures; the comics (2) and the info panel (9) kept |
 | `intro-workshop/slides/workshop-slides.pdf` | the Russian PDF pages with the texts and pictures replaced (raster, 144 dpi) |

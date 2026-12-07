@@ -27,8 +27,8 @@ how the state changes when this event occurs.
 Such transitions are called *external*: the event on them leads to a change of state in the
 state machine. When the `Scaner` module (*Сканер*) detects a target, the drone goes from
 the `Scan` state to the `Combat::Approach` state. A state cannot have two identical outgoing
-transitions with the same event and no mutually exclusive conditions; otherwise the
-behavior of the state machine is undefined—it is unclear which of them will fire.
+transitions with the same event and no mutually exclusive conditions. Otherwise the
+behavior of the state machine is undefined — it is unclear which of them will fire.
 Transitions can have *guard conditions*; they are written in square brackets after the
 event symbol and will be discussed later. Note that transitions whose arrow returns to the
 same state they come from are external too.
@@ -41,14 +41,14 @@ without changing the current state.
 Imagine riding a bicycle. As you ride, you have to keep correcting your position and
 course: leaning to the right and to the left to keep your balance. We could make child
 states and switch between them, but it is much more concise to implement this behavior
-without changing states—with internal transitions triggered by events and the handling of
+without changing states — with internal transitions triggered by events and the handling of
 these events. This way, one state, `Keep balance`, can describe a complex behavior.
 
 In a diagram, internal transitions are drawn as an event and the corresponding commands
 inside the state rectangle, below the entry and exit actions (they are covered in more
-detail in the [next module](06-oop.md)). In the text form of a diagram, internal
-transitions are written as the event name followed by a slash (/). In "Apiary Defence", the
-events of internal transitions are also shown as icons in a yellow frame.
+detail in the [next module](06-oop.md)). In the textual form of a diagram, 
+an internal transition is written as the event name followed by a slash (/). In "Apiary Defence", 
+the events of internal transitions are also shown as icons in a yellow frame.
 
 A state machine diagram describes all the events the program can react to, but only the
 transitions that belong to the *current state* fire. For example, in the default "Stapler"
@@ -100,7 +100,7 @@ units.
 
 ### Problem
 > Write a program for the "Autoborder" that makes it activate its special ability
-> automatically when its integrity drops below 50 %.
+> automatically when its health drops below 50 %.
 
 Real systems, as well as the drones in "Apiary Defence", have a handy tool for generating
 events: the *timer*. Anyone who uses a digital watch or a smart speaker knows the timer
@@ -119,14 +119,13 @@ to the test tube every hour").
 - The `Timer.Tick1S` event (*Таймер.Тик1Секунда*), which the timer generates continuously
   every second; it can be handled or ignored.
 - A similar generated event, `Timer.Tick` (*Таймер.Тик*), which occurs 5 times a second,
-  every 200 ms. This event can be used in situations that need a fast, almost instant
-  reaction.
+  every 200 ms. This event is useful when a quick, near-instant reaction is needed.
 
 The timer can be a good tool for solving tactical problems in the game. In the previous
 module, we came across the weaknesses of the modified "Stapler" program. For example, if
-the enemies drive the drone into a corner, it will have a hard time getting out. One of the
+the enemies drive a drone into a corner, it will have a hard time getting out. One of the
 reasons is that the program we developed does not control the distance to the target, so
-the drone may retreat too far.
+a drone may retreat too far.
 
 Using timer events, you can write a better program for the "Stapler" that keeps its
 distance to the target. To do this, you can add one more child state to the `Combat` state,
@@ -143,7 +142,7 @@ distance traveled, and so on).
 
 ## Notes for the teacher
 
-In this module, we got to know the second fundamental element of state machines—the event.
+In this module, we got to know the second fundamental element of state machines — the event.
 It allows you to create complete state machine diagrams. But state machine programming
 differs from the familiar *imperative* programming found in block-based programming and in
 many text-based programming languages. It is very important to see this difference. Let's
@@ -153,7 +152,7 @@ sum up the key differences in a table:
 |----|----|----|
 | **Programming logic** | Commands are executed one after another | Commands are executed when states change or events occur |
 | **Execution** | Runs continuously | Waits for events most of the time |
-| **Metaphor** | Conveyor belt | Elevator |
+| **Metaphor** | Conveyor belt | Elevator (lift) |
 | **Graphical notation of the program** | Flowchart | State machine diagram |
 | **Where it is used** | Block-based programming (Scratch); programming languages: assembly, C, Pascal, Python, etc. | State machines; libraries for autonomous control, graphical user interfaces, networking, etc. |
 
@@ -161,10 +160,9 @@ The *imperative approach* (from the word *imperative*, that is, expressing a com
 programming through a strict sequence of commands: a computer or an autonomous system will
 do only what the running program tells it to do. Event-driven programming, on the contrary,
 describes only the situations in which changes in the system happen and a reaction is
-needed. That is why the imperative approach is good for programs that carry out specific
-known steps, while the event-driven one is good for controlling autonomous systems in a
-loosely defined environment, for example, when they interact with people or with other
-autonomous systems.
+needed. That is why the imperative approach works well for programs that carry out specific known steps, 
+while the event-driven approach is better suited for controlling autonomous systems 
+in a loosely defined environment — for example, when they interact with people or other autonomous systems.
 
 A good metaphor for imperative programming is a *conveyor belt* in a factory. A conveyor
 works by strictly defined logic, processing parts one after another and assembling the
@@ -182,7 +180,7 @@ state machine diagram for greenhouse control and the corresponding flowchart.
 ![The greenhouse control flowchart](images/greenhouse-flowchart.png)
 
 In a flowchart, the actions are described one after another; the logic is controlled by
-conditions, which set up branches, and loops, which repeat the execution—the logic of the
+conditions, which set up branches, and loops, which repeat the execution — the logic of the
 program is defined by the very sequence of commands. The transitions in a flowchart carry no
 meaning of their own; they only show the order of the command blocks. The blocks themselves
 have no names; only their content matters. A flowchart is always being executed: you have
@@ -199,7 +197,7 @@ well. When you program any system of reasonable complexity, flowcharts, which ha
 hierarchy, grow larger and larger and become inconvenient to use. State machines and
 event-driven programming are a concise way of describing complex systems.
 
-Imperative programming became widespread together with text-based programming languages.
+Imperative programming became widespread along with text-based programming languages.
 Over time, it was complemented by functional, object-oriented, event-driven programming,
 and other approaches. Modern general-purpose programming languages like C++ or Python can
 implement any of these approaches. Event-driven programming is often used to create complex

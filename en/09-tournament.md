@@ -5,20 +5,20 @@
 # 9. Programming tournament
 
 In this module we will learn how to organize a *programming tournament* in the game "Apiary
-Defence". A programming tournament in the game can be a sporting event—essentially,
-esports—with winners and prizes, but a tournament can also be seen as a special competitive
+Defence". A programming tournament in the game can be a sporting event — essentially,
+esports — with winners and prizes, but a tournament can also be seen as a special competitive
 format in education, where participants can test their real knowledge in a competitive
 environment.
 
 ## What kinds of tournaments are there?
 
-Tournaments can be *individual* or *team* ones, where a team of participants shares one
+Tournaments can be *individual* or *team-based*, where a team of participants shares one
 device. Here we will look at examples of the team format, because it encourages discussion
 inside the team and creates an environment for growth: working at a shared device, the
-participants have to reconcile different hypotheses and versions, draw schemes, and come
+participants have to agree on different hypotheses and versions, draw diagrams, and come
 to common decisions.
 
-A tournament involves solving a common task or challenge, equal conditions for all
+A tournament involves a common task or challenge, equal conditions for all
 participants, and transparent criteria for choosing the winners. "Apiary Defence" itself
 does a good job of giving everyone the same starting conditions. You only need to prepare
 the environment and delete all previously created programs, so that the participants create
@@ -38,6 +38,9 @@ building new drones and replacing losses.
 
 ![Energy honey and base integrity in the game interface](images/apiary-wave-honey.png)
 
+*Labels:* **Волна 1/15** — Wave 1/15; **Врагов 12** — Enemies: 12; **+30** — +30 energy honey; **10** (cross) — base integrity (health): 10; 
+**100** (honeycomb) — energy honey: 100.
+
 *How do you choose the winners for such a task?* The available energy honey is shown in the
 upper left corner of the game interface, below the base integrity ("health") value. The
 simplest way is to *compare the energy honey at the start of the very last wave of the
@@ -48,8 +51,8 @@ only in the last wave, the previous waves can be played with deliberately many d
 the extra drones can be sold before the last wave starts. In other words, the score will
 be biased toward completing only the last wave.
 
-Therefore we recommend a more complex but fairer way of counting the energy honey each
-participant spends: *record the amount of honey the participants spend in each wave, and
+Therefore, we recommend a more complex but fairer way of counting the energy honey each
+participant spends: *record the amount of energy honey the participants spend in each wave, and
 add up the results when the level is completed*.
 
 The honey spent in a wave is the total cost of all the drones placed on the field in that
@@ -68,25 +71,25 @@ steps of organizing and running a tournament.
 
 The tournament rules define and approve its key parameters:
 
-- *participants:* school students or university students, the allowed ages, grades; other
-  restrictions on the tournament participants;
-- *number of stages:* whether the tournament has several stages, for example, a qualifying
-  round and a final, or only one stage;
-- *difficulty levels and leagues:* if the participants' skill levels differ a lot, it may
+- *Participants.* School students or university students, the allowed ages, grades; other
+  restrictions on the tournament participants.
+- *Number of stages.* Whether the tournament has several stages, for example, a qualifying
+  round and a final, or only one stage.
+- *Difficulty levels and leagues.* If the participants' skill levels differ a lot, it may
   be worth splitting them into a beginner league and an advanced league that compete
-  independently, with tasks of different difficulty; here it is also important to decide
-  how the participants will be assigned to the leagues—by formal requirements, by choice,
-  or by the results of a preliminary selection;
-- *tournament dates:* solving the task can take from one and a half to three hours. It is
+  independently, with tasks of different difficulty. Here it is also important to decide
+  how the participants will be assigned to the leagues — by formal requirements, by choice,
+  or by the results of a preliminary selection.
+- *Tournament dates.* Solving the task can take from one and a half to three hours. It is
   important to decide when the qualifying stage will take place (in person or online) and
-  how much time will pass before the final task;
-- *tournament organizers:* who is on the organizing committee and what each organizer is
+  how much time will pass before the final task.
+- *Tournament organizers.* Who is on the organizing committee and what each organizer is
   responsible for.
 
 ### 2. Choosing the task
 
 Besides the resource-saving task discussed above, you can take one of the tasks developed
-for "Apiary Defence" as the tournament task, or come up with your own. Let us briefly look
+for "Apiary Defence" as the tournament task, or come up with your own one. Let us briefly look
 at a few tasks from this set that suit a tournament well and can be used either on their
 own or as an additional condition for the resource-saving task:
 
@@ -95,7 +98,6 @@ own or as an additional condition for the resource-saving task:
     can manage this task. This class of tasks is good at encouraging programming, because
     the "Stapler" is a tactically very interesting drone with a weak default program. You
     can use harder versions of this task:
-
     1.  *Complete the first level of the game using only three "Stapler" drones.*
     2.  *Complete the "Tutorial" level using only one "Stapler" drone.*
     3.  *Complete the second or even the third level of the game using only "Staplers".*
@@ -103,34 +105,34 @@ own or as an additional condition for the resource-saving task:
 2.  **"A job for everyone".** *Complete the first level of the game using drones of all
     types in every wave.* This means that the participants need to use at least one drone
     of each type in every wave: "Autoborder", "Stapler", "Smoker", and "Generator". This is
-    a harder task for more advanced participants. Solving it requires knowing the
-    characteristics of each drone type, as well as tactical moves to coordinate them.
+    a harder task for more advanced participants. Solving it requires knowledge of the characteristics  
+    of each drone type, as well as of the tactical moves needed to coordinate them.
 
-3.  **"Decoy Drone".** *Complete the first level of the game using in every wave at least
-    one non-combat drone that draws the enemies to itself.* We already looked at this
-    tactic in the previous modules; here it is presented as a tournament task. Since one of
-    the drones draws the enemy drones to itself, the other drones can attack the enemies
-    without being punished. In this case the participants will need to think through and
+3.  **"Decoy Drone".** *Complete the first level of the game using at least one non-combat drone  
+    that draws the enemies to itself in every wave.* We already explored this
+    tactic in the previous modules, here it is presented as a tournament task. Since one of
+    the drones draws the enemies to itself, the other drones can attack the enemy drones
+    freely. In this case the participants will need to think through and
     implement the smartest possible movement algorithm for the "Decoy Drone", including
     learning to go around obstacles, avoid damage, and so on.
 
 ### 3. Preparation
 
-First of all, you need to open registration for participants or teams. For this you can
-use the [*"Talent" platform*](https://talent.kruzhok.org/) (in Russian) of the NTI Circle
-Movement (the network of technical clubs of the National Technology Initiative, NTI). In
-this case you will get automatic analytics and can generate certificates for participants
+First of all, open a registration form for participants or teams. You can use 
+the [*"Talent" platform*](https://talent.kruzhok.org/) *(content in Russian)* of the NTI Circle Movement 
+(the network of technical clubs of the National Technology Initiative, NTI). 
+This gives you automatic analytics and the ability to generate certificates for participants
 and winners, which may later bring the participants extra points for individual
 achievements when they apply to university (Russian universities add such points to the
 admission score).
 
-You need to choose a suitable room and equipment for the tournament. The room must meet
+You need to arrange a suitable room and equipment for the tournament. The room must meet
 the requirements of the rules. "Apiary Defence" can be run on desktop computers, tablets,
 or mobile phones. Install the latest available version of the game at the participants'
 workstations (the desktop version can be downloaded from the [*website with materials about
-programming in Berloga*](https://platform.kruzhok.org/program) (in Russian), the mobile
+programming in Berloga*](https://platform.kruzhok.org/program) *(content in Russian)*, the mobile
 versions from the [*game website or RuStore*](https://www.rustore.ru/catalog/app/org.kruzhok.apiarydefence)
-(in Russian; RuStore is a Russian app store)). If the participants use their own devices,
+*(content in Russian)* (RuStore is a Russian app store)). If the participants use their own devices,
 make sure this does not break the equal conditions of participation.
 
 Finally, make sure the participants are familiar with the tournament rules. Before the
@@ -149,17 +151,17 @@ competition.
 A tournament can be not just a bright event at your school or club, but also a tool in the
 teacher's hands. Let us look at the two main ways of using a tournament in teaching.
 
-The first way is for students to discover, through the tournament, the limits of their
-knowledge. During the tournament, students notice how far their solutions fall behind the
+The first way is for students to discover the limits of their knowledge through the tournament. 
+During the tournament, students notice how far their solutions fall behind the
 others or, on the contrary, get ahead of them. In this case it is very important to review
 the best solutions after the tournament. The winning participants or teams should present
-their solutions to the whole class in detail: which approaches and algorithms they used,
+their solutions to the whole group in detail: which approaches and algorithms they used,
 how they shared the roles in the team, and so on.
 
 The second way is to use the tournament as an assessment tool. By analyzing the tournament
 results and the programs the participants created, the teacher can find out how well the
 participants have mastered programming, as well as special patterns typical of this
-particular club. Examples of such patterns: whether or not the students name their states,
+particular club. For example, whether or not the students name their states,
 which modules they use most often, how well they know the system of drone modules at all,
 how original the participants' programs are and how much they differ from the default
 programs. Finally, the teacher can get objective statistics about the course of the

@@ -6,9 +6,8 @@
 
 ## Lesson description
 
-This script of a 90-minute lesson for school students in grades 5–8 helps them build, in
-practice, a first understanding of autonomous control. The students learn the basics of
-event-driven programming through the video game "Berloga: Apiary Defence", in which they
+This script of a 90-minute lesson for school students in grades 5–8 helps them build a first understanding of autonomous control in practice. The students learn the basics of
+event-driven programming through the video game "Berloga: Apiary Defence", where they
 have to help the bears defend themselves against cyber-insects.
 
 The materials are available under the Attribution-NonCommercial 4.0 International license
@@ -18,7 +17,7 @@ non-commercial terms and the source and indicate any changes you have made.
 
 ## Expected outcomes
 
-- Telling control apart from programming, using the game as an example: experience of
+- An ability to tell control apart from programming, using the game as an example: experience of
   tactical control in the game and recognizing the need for programming in a game situation
 - The concept of automation in control, using the game as an example. The basics of the
   drone control algorithm in the game
@@ -40,8 +39,7 @@ To run the lesson, you need:
     - operating system: Windows or Linux
 
 2.  The video game "Berloga: Apiary Defence" installed on the computer. You can download the
-    game at [https://platform.kruzhok.org/apiary](https://platform.kruzhok.org/apiary) (in
-    Russian)
+    game at [https://platform.kruzhok.org/apiary](https://platform.kruzhok.org/apiary) *(content in Russian)*
 
 3.  A personal computer for the teacher and a projector
 
@@ -59,8 +57,7 @@ To run the lesson, you need:
 
 ### Stage 0. Preparation (10 min)
 
-Before the students arrive, start the video game "Berloga: Apiary Defence" on every
-computer and leave it on the character selection menu.
+Before the students arrive, start the video game "Berloga: Apiary Defence" (English localization is available) on every computer and leave it on the character selection menu.
 
 ![The start screen of "Apiary Defence": the character selection
 menu](images/apiary-start-menu.jpg)
@@ -108,7 +105,7 @@ Here is the game screen:
   the upper left corner: the amount of energy honey we have and the health. If the
   apiary's health drops to zero, we can no longer resist the cyber-insects, and we lose.
 - The apiary is defended by **units**, which are agricultural machines. Each has its own
-  name (from bottom to top)—"Autoborder", "Stapler", "Smoker", and "Generator"—and its own
+  name (from bottom to top) — "Autoborder", "Stapler", "Smoker", and "Generator" — and its own
   features.
 - In the upper right corner there are buttons that help you control the game: you can
   **start**, **restart**, and **speed up** the wave, and also exit to the menu.
@@ -133,14 +130,14 @@ Now let's solve our first task in "Apiary Defence". The tasks are slightly diffe
 the Tactician and the Programmer.
 
 > **Task 1-a (for the Tactician):** Complete the "Tutorial" level of the game using only
-> "Stapler" drones. Formulate:
+> "Stapler" drones. Explain:
 >
-> 1)  the strengths and weaknesses of this drone;
+> 1)  The strengths and weaknesses of this drone.
 >
-> 2)  what could be improved in how this drone works to complete the level
+> 2)  What could be improved in how this drone works to complete the level.
 
 > **Task 1-b (for the Programmer):** Analyze how the drones controlled by the Tactician
-> work. Formulate their operating logic and try to draw it as a diagram.
+> work. Explain their operating logic and try to draw it as a diagram.
 
 ![Where the "Stapler" drone is on the field](images/stepler-on-field.jpg)
 
@@ -174,16 +171,16 @@ First listen to the Tacticians and write down their answers. The most likely ans
 | Question | Possible answer |
 |----|----|
 | 1. What are the strengths and weaknesses of the "Stapler"? | Strength: attack range (it starts firing from far away)<br>Weakness: low health (it is quickly destroyed when attacked) |
-| 2. What could be improved in how this drone works to complete the level? | • the "Stapler" is vulnerable to damage: retreat when badly damaged;<br>• the "Stapler" has a ranged attack and is vulnerable to damage: retreat from the enemy while still firing;<br>• it is hard to coordinate many "Staplers" by hand: switch on the "special ability" automatically;<br>• at the start, the drones are too far from the enemy: drive toward the enemy but keep a distance;<br>• the enemies can get around the "Staplers": fall back to the base if an enemy comes near it;<br>• the enemies vary in difficulty: concentrate the ranged fire of several "Staplers" on one target. |
+| 2. What could be improved in how this drone works to complete the level? | • The "Stapler" is vulnerable to damage: retreat when badly damaged;<br>• The "Stapler" has a ranged attack and is vulnerable to damage: retreat from the enemy while still firing;<br>• It is hard to coordinate many "Staplers" by hand: switch on the "special ability" automatically;<br>• At the start, the drones are too far from the enemy: drive toward the enemy but keep a distance;<br>• The enemies can get around the "Staplers": fall back to the base if an enemy comes near it;<br>• The enemies vary in difficulty: concentrate the ranged fire of several "Staplers" on one target. |
 
-Then listen to the Programmers. Identify the general patterns in how the drone works (how
-it reacts to enemies, the sequence of its actions, the factors that affect its behavior)
+Then listen to the Programmers. Identify the general patterns in how the drone works 
+(reactions to enemies, the sequence of its actions, the factors that affect its behavior)
 and outline the typical operation of the drone (for example, as a flowchart or a sequence
 of commands).
 
 ### Stage 3. "The Programmer's era" (25 min)
 
-Now let's try to bring one of our improvements to life—namely, retreating from the enemy
+Now let's try to bring one of our improvements to life — namely, retreating from the enemy
 while still firing.
 
 *[Slide 8]*
@@ -202,6 +199,8 @@ that we might have missed in the game itself. But right now we are interested in
 **Programming** button (*cd:/*), which opens the program editor of the "Stapler".
 
 ![The information panel of the "Stapler" drone](images/stepler-info-panel.jpg)
+
+*Labels:* **ДЕЙСТВИЕ** — weapon action area; **Степлер** — "Stapler"; **ОЗ** — health; **Программа: СТЕПЛЕР** — Program: STAPLER; **cd:/** — programming button; **На максимум** — To the max (removes the safe pressure limiter of the compressor and significantly increases the drone’s rate of fire).
 
 *[Slide 10]*
 
@@ -307,15 +306,14 @@ For the final reflection, the teacher can ask the following questions:
 
 Other recommended materials for a deeper dive:
 
-- Programming in Berloga—<https://platform.kruzhok.org/programming> (in Russian)
+- Programming in Berloga — <https://platform.kruzhok.org/programming> *(content in Russian)*
 - Online course "Programming autonomous systems using the game 'Berloga: Apiary
-  Defence'"—<https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem> (in Russian)
+  Defence'" — <https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem> *(content in Russian)*
 
 ## Materials for participants
 
 Additional materials:
 
-- The comic "Cyber-Apiary"—<https://platform.kruzhok.org/comics> (in Russian). You can
+- The comic "Cyber-Apiary" — <https://platform.kruzhok.org/comics> *(content in Russian)*. You can
   print it and hand it out to the students during the lesson.
-- A guide to programming in "Apiary Defence"—<https://disk.yandex.ru/i/0wbqD1ulqyujCA> (in
-  Russian). You can print it and hand it out to the students after the lesson.
+- A guide to programming in "Apiary Defence" — <https://disk.yandex.ru/i/0wbqD1ulqyujCA> *(content in Russian)*. You can print it and hand it out to the students after the lesson.

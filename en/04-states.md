@@ -25,8 +25,8 @@ programming is called *event-driven*.
 In the previous module, we created a program with a retreating "Stapler" in "Apiary
 Defence". Let us look at the states a drone programmed this way can be in. In a state
 machine diagram, a state is drawn as a rectangle with rounded or cut corners. Each state
-has a header with its *name*. This program has four such rectangles—`Scan`, `Combat`,
-`Approach`, and `Attack`—which are its four possible states. The initial state is marked by
+has a header with its *name*. This program has four such rectangles — `Scan`, `Combat`,
+`Approach`, and `Attack` — which are its four possible states. The initial state is marked by
 the *initial pseudostate*, a dot with an arrow, which the game shows as the entry marker
 (*ВХОД*): this program starts by entering the `Scan` state.
 
@@ -39,7 +39,7 @@ time, since we added this function to the original program.
 
 ![State machine diagram of a microwave with a grill](diagrams/4/microwave.svg)
 
-Let us look at another example, not from "Apiary Defence": the program of a microwave with
+Let us look at another example, not from "Apiary Defence", the program of a microwave with
 a grill. This program also has four states: `Heating`, `Grilling`, `Baking`, and
 `Door open`. In this diagram, the initial state is `Heating`; right after entering it, the
 state machine goes to the `Grilling` state. If the door is opened and the corresponding
@@ -63,7 +63,7 @@ off, and in the `Hot` state, the window must be opened fully and the fan turned 
 same way, the greenhouse controller changes the child states at night, based on the
 moisture level readings.
 
-Recall that while in a *child* state, the state machine also remains in the *parent* state.
+Recall that while the state machine is in a *child* state, it also remains in the *parent* state.
 Therefore, the sequence of the greenhouse controller's states may look something like this:
 
 > `Day::Moderate` → `Day::Hot` → `Day::Moderate` → `Day::Hot` → `Day::Moderate` →
@@ -72,7 +72,7 @@ Therefore, the sequence of the greenhouse controller's states may look something
 ## Debugging
 
 When programming state machines, it is important to understand which state the system is
-in at every moment. In "Apiary Defence", you can use an indicator for this—the `LED` module
+in at every moment. In "Apiary Defence", you can use an indicator for this — the `LED` module
 (*Светодиод*).
 
 ### Problem
@@ -99,9 +99,9 @@ parts of the course and when solving more complex problems.
 
 In the programs we have looked at, all states had **names**. In state machines, this is a
 mandatory requirement, since names let us tell states apart by their meaning. Names can be
-given in all advanced programming languages—to functions, variables, objects. This is one
-of the most fundamental relations in programming—between "what it is" and "how it
-works"—which E. Dijkstra, one of the founders of computer science, called *"an oscillation
+given in all advanced programming languages — to functions, variables, objects. This is one
+of the most fundamental relations in programming — between "what it is" and "how it
+works" — which E. Dijkstra, one of the founders of computer science, called *"an oscillation
 between 'representation' and 'what it stands for'"*. The name of a variable or of a state
 in a state machine, together with the meaning behind it, is the simplest *model* of the
 reality that the programmer hides behind this name. Thus, the state name `Scan` or `Day`
@@ -116,7 +116,7 @@ that best describes the drone's work in the new state.
 ## Notes for the teacher
 
 Let us highlight the points that are most important for the teacher. The module was devoted
-to the basic concept of state machines—the *state*. On the one hand, a state is a part of
+to the basic concept of state machines — the *state*. On the one hand, a state is a part of
 a diagram that has a digital (a graph vertex) or a material (a rectangle on paper)
 embodiment. But what matters for us is that a state is an *ideal representation*
 describing some work, a stage of controlling the system.
@@ -128,7 +128,7 @@ Controlling drones is connected with their actions in the game. A programmer nee
 and keep this connection between the ideal representation of a state and its embodiment in
 the drone's actions in the game.
 
-How does an ideal representation arise? In programming languages, the simplest way of
+How does an ideal representation emerge? In programming languages, the simplest way of
 *modeling* reality is choosing the name of a variable or a function. It establishes a
 relation between an element of the program and the expected actions of the program with
 respect to the real world that the program affects. Thus, a variable holds ideal
@@ -137,7 +137,7 @@ same when we name the states in a state machine.
 
 To give a state a name, you need to imagine the whole work of the drone, its "life cycle"
 in the real or virtual world, the *process of controlling* the drone, and then to single
-out some meaningful part of it. This part will become a named state. Different grounds can
+out some meaningful part of it. This part will become a named state. Different bases can
 be used for singling out states, for example:
 
 - a state is an internal quality of the drone (`hit`, `repaired`, etc.);
@@ -145,28 +145,28 @@ be used for singling out states, for example:
 - a state is the drone's orientation toward something in the future (`waiting`, `ready`);
 - and others.
 
-Whatever approach we choose, we, as programmers, must be sure that when the drone's state
+Whatever approach is chosen, we, as programmers, must be sure that when the drone's state
 machine is in a particular state, the drone is in this *mode of operation* and does exactly
 what is expected of it at that moment. The game "Berloga: Apiary Defence" lets you
-constantly switch between the virtual world with the acting drones and the program, thus
-seeing this connection or creating it—in fact, going many times through the cycle we
+regularly switch between the virtual world with the acting drones and the program, thus
+seeing this connection or creating it — in fact, going many times through the cycle we
 talked about in [the first module](01-game-to-cps.md): control → modeling → programming →
 control → …
 
-How can students be brought to such work with the ideal? This requires separating three
-modes of joint work of a group of students (individually or in teams):
+How can we help students reach this kind of work with ideal representations?
+This requires separating three modes of joint work of a group of students (individually or in teams):
 
-1.  programming and control—creating programs and verifying them in the virtual world
+1.  Programming and control — creating programs and verifying them in the virtual world
     (working at the computer, in the game);
-2.  schematization—thinking things over and internal discussions in the case of teamwork,
+2.  Schematization — thinking things over and internal discussions in the case of teamwork,
     recording the results in drawn schemes (working with drawings and schemes);
-3.  discussing versions—comparing the schemes of different participants, finding the
+3.  Discussing versions — comparing the schemes of different participants, finding the
     differences, and generalizing (joint work with a common board and communication space).
 
 The teacher must maintain each of these modes of work. In programming, the teacher needs to
 create focus on the content and the way of creating programs and to consult the
-participants individually on difficult points. In schematization—to help them hold and
-express their own thoughts and choose a way to denote them. In discussing versions—to
+participants individually on difficult points. In schematization — to help them hold and
+express their own thoughts and choose a way to denote them. In discussing versions — to
 create a shared space not of criticism but of understanding and holding complexity,
 including through special questions about the variants of schemes proposed by the
 participants.
