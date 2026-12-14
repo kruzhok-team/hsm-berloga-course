@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="212.38768mm"
+   height="181.40323mm"
+   viewBox="0 0 212.38768 181.40323"
+   version="1.1"
+   id="svg4646"
+   inkscape:version="0.92.5 (2060ec1f9f, 2020-04-08)"
+   sodipodi:docname="diagn-1-field.svg">
+  <defs
+     id="defs4640">
+    <marker
+       inkscape:stockid="TriangleInL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker4504"
+       style="overflow:visible"
+       inkscape:isstock="true">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4502"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="scale(-0.8)" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker4488"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="TriangleInL"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         transform="scale(-0.8)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path4486" />
+    </marker>
+    <marker
+       inkscape:isstock="true"
+       style="overflow:visible"
+       id="marker4468"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="TriangleInL"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         transform="scale(-0.8)"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         id="path4466" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleInL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker4478"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4476"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="scale(-0.8)" />
+    </marker>
+    <marker
+       inkscape:stockid="TriangleInL"
+       orient="auto"
+       refY="0"
+       refX="0"
+       id="marker4270"
+       style="overflow:visible"
+       inkscape:isstock="true"
+       inkscape:collect="always">
+      <path
+         inkscape:connector-curvature="0"
+         id="path4268"
+         d="M 5.77,0 -2.88,5 V -5 Z"
+         style="fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:1.00000003pt;stroke-opacity:1"
+         transform="scale(-0.8)" />
+    </marker>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="0.98994949"
+     inkscape:cx="335.97872"
+     inkscape:cy="219.83704"
+     inkscape:document-units="mm"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="0"
+     inkscape:window-width="2452"
+     inkscape:window-height="1486"
+     inkscape:window-x="108"
+     inkscape:window-y="40"
+     inkscape:window-maximized="1" />
+  <metadata
+     id="metadata4643">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-1.1513935,-12.018626)">
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4290"
+       d="M 13.783722,193.25267 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,182.6488 H 183.78372"
+       id="path4292"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4294"
+       d="M 13.783722,172.04492 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,161.44105 H 183.78372"
+       id="path4296"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4298"
+       d="M 13.783722,150.83719 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,140.23332 H 183.78372"
+       id="path4300"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4302"
+       d="M 13.783722,129.62943 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,119.02557 H 183.78372"
+       id="path4304"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4306"
+       d="M 13.783722,108.42169 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,97.817827 H 183.78372"
+       id="path4308"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4310"
+       d="M 13.783722,87.213957 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,76.610088 H 183.78372"
+       id="path4312"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4314"
+       d="M 13.783722,66.006215 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,55.402345 H 183.78372"
+       id="path4316"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4318"
+       d="M 13.783722,44.798474 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,34.194604 H 183.78372"
+       id="path4320"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4322"
+       d="M 13.783722,23.590734 H 183.78372"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,193.25267 H 194.1751"
+       id="path4324"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4326"
+       d="M 13.783722,182.6488 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,172.04492 H 194.1751"
+       id="path4328"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4330"
+       d="M 13.783722,161.44105 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,150.83719 H 194.1751"
+       id="path4332"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4334"
+       d="M 13.783722,140.23332 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,129.62943 H 194.1751"
+       id="path4336"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4338"
+       d="M 13.783722,119.02557 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,108.42169 H 194.1751"
+       id="path4340"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4342"
+       d="M 13.783722,97.817827 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,87.213957 H 194.1751"
+       id="path4344"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4346"
+       d="M 13.783722,76.610088 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,66.006215 H 194.1751"
+       id="path4348"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4350"
+       d="M 13.783722,55.402345 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,44.798474 H 194.1751"
+       id="path4352"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4354"
+       d="M 13.783722,34.194604 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 13.783722,23.590734 H 194.1751"
+       id="path4356"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4406"
+       d="m 13.783722,13.300856 0.16904,180.120854"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 24.556632,13.300856 V 193.42171"
+       id="path4408"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4410"
+       d="M 35.160512,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 45.764382,13.300856 V 193.42171"
+       id="path4412"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4414"
+       d="M 56.368242,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 66.972112,13.300856 V 193.42171"
+       id="path4416"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4418"
+       d="M 77.576002,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 88.179862,13.300856 V 193.42171"
+       id="path4420"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4422"
+       d="M 98.783732,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 109.38759,13.300856 V 193.42171"
+       id="path4424"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4426"
+       d="M 119.99146,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 130.59533,13.300856 V 193.42171"
+       id="path4428"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4430"
+       d="M 141.1992,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 151.80307,13.300856 V 193.42171"
+       id="path4432"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4434"
+       d="M 162.40694,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 173.01081,13.300856 V 193.42171"
+       id="path4436"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4438"
+       d="M 183.61468,13.300856 V 193.42171"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4440"
+       d="M 13.783722,18.582549 H 194.46156"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path4442"
+       d="M 13.783722,188.14999 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 189.18984,13.121846 V 193.42171"
+       id="path4444"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 19.244432,13.300856 V 193.42171"
+       id="path4446"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <rect
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.5;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="rect4448"
+       width="159.08694"
+       height="159.11139"
+       x="24.523256"
+       y="23.564861"
+       ry="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="25.251894"
+       y="188.41516"
+       id="text4098"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"><tspan
+         sodipodi:role="line"
+         id="tspan4096"
+         x="25.251894"
+         y="188.41516"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px">(0; 0)</tspan></text>
+    <circle
+       r="5.0456619"
+       cy="177.25278"
+       cx="29.915499"
+       id="circle4108"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <circle
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4110"
+       cx="29.915499"
+       cy="177.25278"
+       r="0.87706941"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <text
+       id="text4210"
+       y="180.70285"
+       x="31.757051"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px"
+         y="180.70285"
+         x="31.757051"
+         id="tspan4208"
+         sodipodi:role="line">(5; 5)</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker4270)"
+       d="m 29.915502,157.56359 v 19.65477"
+       id="path4266"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <circle
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4452"
+       cx="82.879395"
+       cy="177.25278"
+       r="5.0456619" />
+    <circle
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       r="0.87706941"
+       cy="177.25278"
+       cx="82.879395"
+       id="circle4454"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path4456"
+       d="m 82.879412,157.56359 v 19.65477"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker4478)" />
+    <text
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="84.201248"
+       y="180.70285"
+       id="text4460"><tspan
+         sodipodi:role="line"
+         id="tspan4458"
+         x="84.201248"
+         y="180.70285"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px">(55; 5)</tspan></text>
+    <circle
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4462"
+       cx="29.915499"
+       cy="23.605461"
+       r="5.0456619" />
+    <circle
+       r="5.0456619"
+       cy="23.605461"
+       cx="82.879395"
+       id="circle4464"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <circle
+       r="2.0645897"
+       cy="23.605461"
+       cx="29.915499"
+       id="circle4214"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#00ff00;fill-opacity:1;fill-rule:evenodd;stroke:#140000;stroke-width:0.47079277;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="30.74431"
+       y="29.724308"
+       id="text4218"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"><tspan
+         sodipodi:role="line"
+         id="tspan4216"
+         x="30.74431"
+         y="29.724308"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px">(5; 150)</tspan></text>
+    <circle
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#ff0000;fill-opacity:1;fill-rule:evenodd;stroke:#140000;stroke-width:0.47079277;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4230"
+       cx="82.879395"
+       cy="23.605461"
+       r="2.0645897"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <text
+       id="text4234"
+       y="29.724308"
+       x="84.926163"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px"
+         y="29.724308"
+         x="84.926163"
+         id="tspan4232"
+         sodipodi:role="line">(55; 151)</tspan></text>
+    <circle
+       r="5.0456619"
+       cy="-177.33159"
+       cx="146.47284"
+       id="circle4470"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"
+       transform="scale(1,-1)" />
+    <circle
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4472"
+       cx="146.47284"
+       cy="-177.33159"
+       r="0.87706941"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"
+       transform="scale(1,-1)" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker4468)"
+       d="m 146.47285,184.39231 v -7.02628"
+       id="path4474"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <circle
+       r="5.0456619"
+       cy="178.21983"
+       cx="-103.07648"
+       id="circle4480"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"
+       transform="rotate(-90)" />
+    <circle
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4482"
+       cx="-103.07648"
+       cy="178.21983"
+       r="0.87706941"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"
+       transform="rotate(-90)" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker4488)"
+       d="m 158.53062,103.07649 h 19.65477"
+       id="path4484"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="cc"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <circle
+       transform="matrix(0,-1,-1,0,0,0)"
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#000000;stroke-width:0.31685096;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4490"
+       cx="-113.786"
+       cy="-29.892031"
+       r="5.0456619" />
+    <circle
+       transform="matrix(0,-1,-1,0,0,0)"
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       r="0.87706941"
+       cy="-29.892031"
+       cx="-113.786"
+       id="circle4492"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#000000;fill-opacity:1;fill-rule:evenodd;stroke:none;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate" />
+    <path
+       inkscape:export-ydpi="300"
+       inkscape:export-xdpi="300"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       sodipodi:nodetypes="cc"
+       inkscape:connector-curvature="0"
+       id="path4494"
+       d="M 49.581212,113.78602 H 29.926442"
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.26499999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-start:url(#marker4504)" />
+    <text
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       id="text4252"
+       y="16.534182"
+       x="189.95099"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;fill:#0000ff;stroke-width:0.26458332px"
+         y="16.534182"
+         x="189.95099"
+         id="tspan4250"
+         sodipodi:role="line">(155; 155)</tspan></text>
+    <circle
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       r="0.87706941"
+       cy="18.568222"
+       cx="189.20239"
+       id="circle4260"
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate" />
+    <text
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       id="text4498"
+       y="185.60883"
+       x="0.86352682"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#0000ff;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;fill:#0000ff;stroke-width:0.26458332px"
+         y="185.60883"
+         x="0.86352682"
+         id="tspan4496"
+         sodipodi:role="line">(-5; -5)</tspan></text>
+    <circle
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:#0000ff;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.05507708;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="circle4500"
+       cx="19.358339"
+       cy="188.1774"
+       r="0.87706941"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <text
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       id="text4508"
+       y="156.64816"
+       x="30.74431"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       xml:space="preserve"><tspan
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px"
+         y="156.64816"
+         x="30.74431"
+         id="tspan4506"
+         sodipodi:role="line">(0; +145)</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.58333302px;line-height:60.00000238%;font-family:Jura;-inkscape-font-specification:Jura;text-align:start;letter-spacing:0px;word-spacing:0px;text-anchor:start;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.26458332px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       x="84.866394"
+       y="156.64816"
+       id="text4512"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937"><tspan
+         sodipodi:role="line"
+         id="tspan4510"
+         x="84.866394"
+         y="156.64816"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:5.64444447px;font-family:Rkm;-inkscape-font-specification:Rkm;stroke-width:0.26458332px">(0; +146)</tspan></text>
+    <rect
+       style="color:#000000;clip-rule:nonzero;display:inline;overflow:visible;visibility:visible;opacity:1;isolation:auto;mix-blend-mode:normal;color-interpolation:sRGB;color-interpolation-filters:linearRGB;solid-color:#000000;solid-opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.40000001;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal;color-rendering:auto;image-rendering:auto;shape-rendering:auto;text-rendering:auto;enable-background:accumulate"
+       id="rect1479"
+       width="170.02246"
+       height="169.60681"
+       x="19.17499"
+       y="18.56871"
+       inkscape:export-xdpi="300"
+       inkscape:export-ydpi="300" />
+    <path
+       sodipodi:nodetypes="cc"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       d="M 194.1751,13.300856 V 193.42171"
+       id="path1481"
+       inkscape:connector-curvature="0"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-ydpi="300.00937" />
+    <path
+       inkscape:export-ydpi="300.00937"
+       inkscape:export-xdpi="300.00937"
+       inkscape:export-filename="/home/dralex/Disk/ЦИОТ/Кружки/НКФП/Педагогика/Онлайн-курс/Рисунки/5-3-схема поля.png"
+       inkscape:connector-curvature="0"
+       id="path1487"
+       d="M 13.783722,13.300856 H 194.1751"
+       style="opacity:1;vector-effect:none;fill:none;fill-opacity:1;fill-rule:evenodd;stroke:#666666;stroke-width:0.308;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:0.92400001, 0.92400001;stroke-dashoffset:0;stroke-opacity:1;marker:none;marker-start:none;paint-order:normal"
+       sodipodi:nodetypes="cc" />
+  </g>
+</svg>
