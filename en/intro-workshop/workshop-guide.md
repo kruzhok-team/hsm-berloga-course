@@ -6,9 +6,9 @@
 
 ## Lesson description
 
-This script of a 90-minute lesson for school students in grades 5–8 helps them build, in
-practice, a first understanding of autonomous control. The students learn the basics of
-event-driven programming through the video game "Berloga: Apiary Defence", in which they
+This script of a 90-minute lesson for school students in grades 5–8 helps them build a first understanding 
+of autonomous control in practice. The students learn the basics of
+event-driven programming through the video game "Berloga: Apiary Defence", where they
 have to help the bears defend themselves against cyber-insects.
 
 The materials are available under the Attribution-NonCommercial 4.0 International license
@@ -18,7 +18,7 @@ non-commercial terms and the source and indicate any changes you have made.
 
 ## Expected outcomes
 
-- Telling control apart from programming, using the game as an example: experience of
+- An ability to tell control apart from programming, using the game as an example: experience of
   tactical control in the game and recognizing the need for programming in a game situation
 - The concept of automation in control, using the game as an example. The basics of the
   drone control algorithm in the game
@@ -40,8 +40,7 @@ To run the lesson, you need:
     - operating system: Windows or Linux
 
 2.  The video game "Berloga: Apiary Defence" installed on the computer. You can download the
-    game at [https://platform.kruzhok.org/apiary](https://platform.kruzhok.org/apiary) (in
-    Russian)
+    game at [https://platform.kruzhok.org/apiary-en](https://platform.kruzhok.org/apiary-en).
 
 3.  A personal computer for the teacher and a projector
 
@@ -59,8 +58,7 @@ To run the lesson, you need:
 
 ### Stage 0. Preparation (10 min)
 
-Before the students arrive, start the video game "Berloga: Apiary Defence" on every
-computer and leave it on the character selection menu.
+Before the students arrive, start the video game "Berloga: Apiary Defence" (English localization is available) on every computer and leave it on the character selection menu.
 
 ![The start screen of "Apiary Defence": the character selection
 menu](images/apiary-start-menu.jpg)
@@ -91,9 +89,8 @@ programmer made a mistake in the code of the cyber-insects, and now they attack 
 steal the precious energy honey. We need to help the bears fight off the attacks by
 programming agricultural drones.
 
-The game has different characters; today we will play as the strong, armored Beekeeper
-(*ПАСЕЧНИК*). Press the **Play** button (*ИГРАТЬ*) and then choose the "Tutorial" level
-(*Обучающий уровень*).
+The game has different characters; today we will play as the strong, armored Beekeeper. Press the **Play** button 
+and then choose the "Tutorial" level.
 
 *[Slide 3]*
 
@@ -108,7 +105,7 @@ Here is the game screen:
   the upper left corner: the amount of energy honey we have and the health. If the
   apiary's health drops to zero, we can no longer resist the cyber-insects, and we lose.
 - The apiary is defended by **units**, which are agricultural machines. Each has its own
-  name (from bottom to top)—"Autoborder", "Stapler", "Smoker", and "Generator"—and its own
+  name (from bottom to top) — "Autoborder", "Stapler", "Smoker", and "Generator" — and its own
   features.
 - In the upper right corner there are buttons that help you control the game: you can
   **start**, **restart**, and **speed up** the wave, and also exit to the menu.
@@ -133,14 +130,14 @@ Now let's solve our first task in "Apiary Defence". The tasks are slightly diffe
 the Tactician and the Programmer.
 
 > **Task 1-a (for the Tactician):** Complete the "Tutorial" level of the game using only
-> "Stapler" drones. Formulate:
+> "Stapler" drones. Explain:
 >
-> 1)  the strengths and weaknesses of this drone;
+> 1)  The strengths and weaknesses of this drone.
 >
-> 2)  what could be improved in how this drone works to complete the level
+> 2)  What could be improved in how this drone works to complete the level.
 
 > **Task 1-b (for the Programmer):** Analyze how the drones controlled by the Tactician
-> work. Formulate their operating logic and try to draw it as a diagram.
+> work. Explain their operating logic and try to draw it as a diagram.
 
 ![Where the "Stapler" drone is on the field](images/stepler-on-field.jpg)
 
@@ -155,9 +152,8 @@ the Tactician and the Programmer.
 >     placed differently. To do this, press the corresponding button ![restart
 >     wave](images/icon-restart-wave.png) (the curved arrow).
 >
-> 2.  When placing the drones, they can take into account the visibility (*ВИДИМОСТЬ*) and
->     action (*ДЕЙСТВИЕ*) zones during combat (they are shown when you click a drone during
->     combat)
+> 2.  When placing the drones, they can take into account the visibility and
+>     action zones during combat (they are shown when you click a drone during combat)
 >
 > 3.  They can use special buttons that help in combat:
 >
@@ -174,16 +170,16 @@ First listen to the Tacticians and write down their answers. The most likely ans
 | Question | Possible answer |
 |----|----|
 | 1. What are the strengths and weaknesses of the "Stapler"? | Strength: attack range (it starts firing from far away)<br>Weakness: low health (it is quickly destroyed when attacked) |
-| 2. What could be improved in how this drone works to complete the level? | • the "Stapler" is vulnerable to damage: retreat when badly damaged;<br>• the "Stapler" has a ranged attack and is vulnerable to damage: retreat from the enemy while still firing;<br>• it is hard to coordinate many "Staplers" by hand: switch on the "special ability" automatically;<br>• at the start, the drones are too far from the enemy: drive toward the enemy but keep a distance;<br>• the enemies can get around the "Staplers": fall back to the base if an enemy comes near it;<br>• the enemies vary in difficulty: concentrate the ranged fire of several "Staplers" on one target. |
+| 2. What could be improved in how this drone works to complete the level? | • The "Stapler" is vulnerable to damage: retreat when badly damaged;<br>• The "Stapler" has a ranged attack and is vulnerable to damage: retreat from the enemy while still firing;<br>• It is hard to coordinate many "Staplers" by hand: switch on the "special ability" automatically;<br>• At the start, the drones are too far from the enemy: drive toward the enemy but keep a distance;<br>• The enemies can get around the "Staplers": fall back to the base if an enemy comes near it;<br>• The enemies vary in difficulty: concentrate the ranged fire of several "Staplers" on one target. |
 
-Then listen to the Programmers. Identify the general patterns in how the drone works (how
-it reacts to enemies, the sequence of its actions, the factors that affect its behavior)
+Then listen to the Programmers. Identify the general patterns in how the drone works 
+(reactions to enemies, the sequence of its actions, the factors that affect its behavior)
 and outline the typical operation of the drone (for example, as a flowchart or a sequence
 of commands).
 
 ### Stage 3. "The Programmer's era" (25 min)
 
-Now let's try to bring one of our improvements to life—namely, retreating from the enemy
+Now let's try to bring one of our improvements to life — namely, retreating from the enemy
 while still firing.
 
 *[Slide 8]*
@@ -201,7 +197,8 @@ in the lower right corner. It shows important descriptions and characteristics o
 that we might have missed in the game itself. But right now we are interested in the
 **Programming** button (*cd:/*), which opens the program editor of the "Stapler".
 
-![The information panel of the "Stapler" drone](images/stepler-info-panel.jpg)
+![The information panel of the "Stapler" drone](../images/apiary-stepler-card.jpg)
+
 
 *[Slide 10]*
 
@@ -215,14 +212,13 @@ program is shown here seem unusual to you? What looks unfamiliar?
 In the world of Berloga, systems are programmed in a special language: the language of
 state machines. Each rectangle with rounded corners is a particular state of the drone.
 States describe the behavior of the unit: a "mode of operation" in which only certain
-actions are performed. The default program of the "Stapler" has four states: `Scan`, in
-which it searches for a target, and the composite state `Combat`, which contains two more
-nested states, `Approach` and `Attack`.
+actions are performed. The default program of the "Stapler" has four states: "`Scan`", in
+which it searches for a target, and the composite state "`Combat`", which contains two more
+nested states, "`Approach`" and "`Attack`".
 
 For the "Stapler" to move from one state to another, some event must occur. In the editor,
 these events are shown as yellow frames on the arrows. For example, the transition from the
-`Scan` state to the `Approach` state happens when the `Scaner.TargetAcquired` event
-(*Сканер.ЦельПолучена*) occurs.
+"`Scan`" state to the "`Approach`" state happens when the `Scaner.TargetAcquired` trigger occurs.
 
 Let's take a closer look at the editor interface so that we can change the program on our
 own.
@@ -248,35 +244,34 @@ Now let's try to edit the program so that the "Stapler" keeps its distance from 
 
 1.  Create a new state in which the drone will retreat
 
-2.  Using the pop-up menu (press and hold the state), rename it to `Distance`, and then drag
-    it into the `Combat` state, since the drone will have to retreat during combat
+2.  Using the pop-up menu (press and hold the state), rename it to "`Distance`", and then drag
+    it into the "`Combat`" state, since the drone will have to retreat during combat.
 
-3.  Now add an event and a command that make the drone retreat from the target
+3.  Now add an event and a command that make the drone retreat from the target.
 
-4.  First choose the event that will trigger the actions of the drone: in the `General`
-    module (*Общие*), the `Entry` event (*Вход*) fires every time the drone enters this
-    state
+4.  First choose the event that will trigger the actions of the drone: in the "`General`"
+    module, the `Entry` event fires every time the drone enters this
+    state.
 
-5.  Choose the command that will be executed on this triggering event: `MoveFromTarget`
-    (*ДвигатьсяОтЦели*) of the `Navigation` module (*МодульДвижения*). The `Distance` state
-    now means that the drone moves away from the target
+5.  Choose the command that will be executed on this trigger: "`MoveFromTarget`"
+    of the "`Navigation`" module. The "`Distance`" state
+    now means that the drone moves away from the target.
 
-6.  Drag the plus sign to draw a transition arrow from the `Attack` state to the `Distance`
+6.  Drag the plus sign to draw a transition arrow from the "`Attack`" state to the "`Distance`"
     state
 
 7.  Select the transition arrow (it turns yellow) and press the **Edit** button
-    (*Редактировать*) to choose a suitable event. When the other modules offer no
-    ready-made events, it is convenient to use an event of the `Timer` module (*Таймер*).
+    to choose a suitable event. When the other modules offer no
+    ready-made events, it is convenient to use an event of the "`Timer`" module.
 
-    In the `Timer` module, choose the `Tick` event (*Тик*), which fires 5 times per second.
-    Set the condition (*Условие*) under which the event will change the state.
+    In the "`Timer`" module, choose the "`Tick`" event, which fires 5 times per second.
+    Set the condition under which the event will change the state.
 
-    In the `TargetAnalyser` module (*АнализаторЦели*), choose the value `DistanceTo`
-    (*ДистанцияДоЦели*) ≤ 20, i.e. when the enemy is no more than 2 cells away from the
-    drone
+    In the "`TargetAnalyser`" module, choose the value"`DistanceTo`" ≤ 20, 
+i.e. when the enemy is no more than 2 cells away from the drone.
 
 8.  After that, create the reverse transition: if your drone has moved too far away
-    (> 25), return it to the `Attack` state
+    (> 25), return it to the "`Attack`" state
 
 9.  Save the program so that you can change it later and apply it to other "Staplers".
     Give the program a new name so that you don't lose it later
@@ -307,15 +302,14 @@ For the final reflection, the teacher can ask the following questions:
 
 Other recommended materials for a deeper dive:
 
-- Programming in Berloga—<https://platform.kruzhok.org/programming> (in Russian)
+- Programming in Berloga — <https://platform.kruzhok.org/programming> *(content in Russian)*
 - Online course "Programming autonomous systems using the game 'Berloga: Apiary
-  Defence'"—<https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem> (in Russian)
+  Defence'" — <https://www.lektorium.tv/programmirovanie-avtonomnyh-sistem> *(content in Russian)*
 
 ## Materials for participants
 
 Additional materials:
 
-- The comic "Cyber-Apiary"—<https://platform.kruzhok.org/comics> (in Russian). You can
+- The comic "Cyber-Apiary" — <https://platform.kruzhok.org/comics> *(content in Russian)*. You can
   print it and hand it out to the students during the lesson.
-- A guide to programming in "Apiary Defence"—<https://disk.yandex.ru/i/0wbqD1ulqyujCA> (in
-  Russian). You can print it and hand it out to the students after the lesson.
+- A guide to programming in "Apiary Defence" — <https://disk.yandex.ru/i/0wbqD1ulqyujCA> *(content in Russian)*. You can print it and hand it out to the students after the lesson.
